@@ -1,0 +1,22 @@
+{
+  "packs": [
+    {
+      "id": "yushan",
+      "name": "玉山",
+      "vector": "yushan.pmtiles",
+      "dem": "yushan-dem.pmtiles",
+      "bytes": 2483960,
+      "bbox": [
+        120.88,
+        23.42,
+        120.99,
+        23.53
+      ],
+      "center": [
+        120.935,
+        23.475
+      ],
+      "updated": "2027-01-01"
+    }
+  ]
+}
