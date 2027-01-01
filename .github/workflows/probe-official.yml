@@ -1,0 +1,9 @@
+name: probe-official
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe ysnp and spnp
+        run: |
+          for u in https://www.ysnp.gov.tw/ https://www.spnp.gov.tw/ https://www.taroko.gov.tw/; do echo "== $u"; curl -sS -o /tmp/out.html -w 'HTTP %{http_code} size %{size_download}\n' --max-time 20 -A 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15' "$u" || echo FAILED; head -c 300 /tmp/out.html; echo; done
